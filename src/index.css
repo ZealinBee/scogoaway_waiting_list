@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --primary-light: #5eead4;
+  --accent: #2dd4bf;
+  --bg-gradient-start: #f0fdfa;
+  --bg-gradient-end: #ffffff;
+  --text-primary: #134e4a;
+  --text-secondary: #5f7572;
+  --text-light: #94a3b8;
+  --white: #ffffff;
+  --shadow-sm: 0 1px 2px rgba(13, 148, 136, 0.05);
+  --shadow-md: 0 4px 12px rgba(13, 148, 136, 0.1);
+  --shadow-lg: 0 8px 30px rgba(13, 148, 136, 0.12);
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: linear-gradient(180deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
